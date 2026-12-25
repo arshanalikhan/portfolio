@@ -1,933 +1,355 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arshan  Ali Khan | Engineering Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arshan Ali Khan: civil engineering, then code, then AI</title>
+  <meta name="description" content="AI/ML intern at IIT Roorkee and founder of Arshan Labs. Measured results, SafeStruct AI (patent filed), Arshan OS, GlassDock, Pixboard and more.">
+  <link rel="canonical" href="https://arshanalikhan.github.io/portfolio/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://arshanalikhan.github.io/portfolio/">
+  <meta property="og:title" content="Arshan Ali Khan">
+  <meta property="og:description" content="Civil engineering first, then code, then AI. I build from the ground up.">
+  <meta property="og:image" content="https://arshanalikhan.github.io/portfolio/assets/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arshan Ali Khan, beside a building drawn as a timeline from 2019 to now.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#12396B">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&amp;display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Cursor Effects -->
-    <div class="cursor"></div>
-    <div class="cursor-dot"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-    <!-- Header -->
-    <header>
-        <nav>
-            <div class="logo">Arshan<span> Ali Khan</span></div>
-            <div class="nav-links">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                 <a href="#education">Education</a>
-                <a href="#projects">Projects</a>
-                <a href="#experience">Experience</a>
-                <a href="#certifications">Certifications</a>
-                <a href="#languages">Languages</a>
-                <a href="#contact">Contact</a>
-            </div>
-        </nav>
-    </header>
-
-    <!-- Hero Section -->
-    <!-- Hero Section -->
-<section id="home" class="hero">
-    <div class="hero-content fade-in">
-        <h1 data-text="Engineering the Future">Engineering the Future</h1>
-        <p class="hero-subtitle">Data Scientist, Software Engineer & Civil Engineer</p>
-        <p class="hero-description">I laid foundations with Civil, built logic with Code, and found insight through Data—to engineer the future from ground to cloud.</p>
-        <div class="hero-buttons">
-            <a href="#projects" class="btn btn-primary">View Projects</a>
-            <a href="#contact" class="btn btn-outline">Get in Touch</a>
-        </div>
-        <div class="tech-stack">
-            <div class="tech-item">
-                <span>☕</span> <!-- Java -->
-            </div>
-            <div class="tech-item">
-                <span>🐍</span> <!-- Python -->
-            </div>
-            <div class="tech-item">
-                <span>⚛️</span> <!-- React -->
-            </div>
-            <div class="tech-item">
-                <span>🤖</span> <!-- AI -->
-            </div>
-            <div class="tech-item">
-                <span>⚙️</span> <!-- Engineering -->
-            </div>
-        </div>
+  <header class="bar">
+    <div class="wrap">
+      <a class="home" href="#top" aria-label="Arshan Ali Khan, back to the top">
+        <svg viewBox="0 0 30 30" width="30" height="30" aria-hidden="true"><path class="m" d="M8.5 9V5M15 9V4M21.5 9V5"/><path class="l" d="M7 26V10h16v16M7 18h16M15 10v16M2 26h26"/></svg>
+      </a>
+      <nav aria-label="Sections">
+        <a href="#results">Results</a>
+        <a href="#projects">Projects</a>
+        <a href="#research">Research</a>
+        <a class="extra" href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-    <div class="hero-image">
-        <div class="profile-container">
-            <img src="https://github.com/arshanalikhan/portfolio/blob/main/1736966835571.jpeg" alt="Arshan Ali Khan" class="profile-photo">
-            <div class="profile-glow"></div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap" id="top">
+      <div class="intro">
+        <h1>Arshan Ali Khan</h1>
+        <p class="statement">Civil engineering first,<br>then code, then AI.<br>I build from the ground up.</p>
+        <p>I'm an AI/ML intern in the Built Environment Laboratory at IIT Roorkee, and I founded Arshan Labs, which publishes AI Learning Tracker Pro.</p>
+        <p class="buttons">
+          <a class="button main" href="mailto:arshanalikhan.ai@gmail.com">Email me</a>
+          <a class="button" href="https://www.linkedin.com/in/arshanalikhan/">LinkedIn</a>
+          <a class="button" href="https://github.com/arshanalikhan">GitHub</a>
+        </p>
+      </div>
+
+      <!-- The building from the GitHub profile (tools/build_assets.py there). Each level links to its part of the page. -->
+      <nav class="building" aria-label="Timeline, newest first">
+        <svg viewBox="0 0 200 318" aria-hidden="true">
+          <g class="st0"><path class="l d" d="M2 272H198" stroke-width="1.8" pathLength="1"/><path class="t f" d="M4 281l9-9M9 281l9-9M14 281l9-9M34 281l9-9M39 281l9-9M44 281l9-9M64 281l9-9M69 281l9-9M74 281l9-9M94 281l9-9M99 281l9-9M104 281l9-9M124 281l9-9M129 281l9-9M134 281l9-9M154 281l9-9M159 281l9-9M164 281l9-9" stroke-width="1"/><path class="c f" d="M34 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22M99.5 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22M165 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22"/><path class="l d" d="M34 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22M99.5 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22M165 272v22l-9 10h-5v14h37v-14h-5l-9-10v-22" pathLength="1"/></g>
+          <g class="st1"><path class="c f" fill-rule="evenodd" d="M34 210h140v62h-140zM43 219h56.5v53h-56.5zM108.5 219h56.5v53h-56.5z"/><path class="l d" d="M34 210h140v62h-140zM43 219h56.5v53h-56.5zM108.5 219h56.5v53h-56.5z" pathLength="1"/><g class="f"><path class="l" d="M61.2 238h20v34h-20z"/><path class="l" d="M76.2 256v3" stroke-width="2"/><path class="l" d="M126.8 238h20v34h-20z"/><path class="l" d="M141.8 256v3" stroke-width="2"/></g></g>
+          <g class="st2"><path class="c f" fill-rule="evenodd" d="M34 148h140v62h-140zM43 157h56.5v53h-56.5zM108.5 157h56.5v53h-56.5z"/><path class="l d" d="M34 148h140v62h-140zM43 157h56.5v53h-56.5zM108.5 157h56.5v53h-56.5z" pathLength="1"/><g class="f"><path class="l" d="M50.2 168.5h42v30h-42z"/><path class="l s" d="M50.2 168.5h42v8h-42z"/><path class="l s" d="M75.2 182.5l0 11 3-2.6 2.2 4 1.8-1-2.1-3.9 3.7-.4z" stroke-width="1"/><path class="l" d="M125.8 172.5h22v22h-22z"/><path class="l" d="M130.8 172.5v-6M130.8 194.5v6M125.8 177.5h-6M147.8 177.5h6M136.8 172.5v-6M136.8 194.5v6M125.8 183.5h-6M147.8 183.5h6M142.8 172.5v-6M142.8 194.5v6M125.8 189.5h-6M147.8 189.5h6"/><path class="l" d="M131.8 178.5h10v10h-10z" stroke-width="1"/></g></g>
+          <g class="st3"><path class="c f" fill-rule="evenodd" d="M34 86h140v62h-140zM43 95h56.5v53h-56.5zM108.5 95h56.5v53h-56.5z"/><path class="l d" d="M34 86h140v62h-140zM43 95h56.5v53h-56.5zM108.5 95h56.5v53h-56.5z" pathLength="1"/><g class="f"><path class="l" d="M62.2 95l5 9-3 7 9 9-3 8 8 9-2 11" stroke-width="1.6"/><path class="m" d="M86.2 112.5c-7-9-27-8-31 3-4 11 6 21 18 20 12-1 20-12 14-21-2-3-5-5-9-6" stroke-width="1.8"/><path class="l" d="M122.8 103.5h28v36h-28z"/><path class="l" d="M128.8 111.5h16M128.8 117.5h12M128.8 123.5h16" stroke-width="1.2"/><path class="m" d="M136.8 132.5l3.5 3.5 7-8" stroke-width="2"/></g></g>
+          <g class="st4"><path class="c f" fill-rule="evenodd" d="M34 24h140v62h-140zM43 33h56.5v53h-56.5zM108.5 33h56.5v53h-56.5z"/><path class="l d" d="M34 24h140v62h-140zM43 33h56.5v53h-56.5zM108.5 33h56.5v53h-56.5z" pathLength="1"/><g class="f"><path class="l" d="M56.2 40.5h30v38h-30z"/><path class="l" d="M61.2 48.5h11M76.2 48.5h5M61.2 54.5h11M76.2 54.5h5M61.2 66.5h11M76.2 66.5h5M61.2 72.5h11M76.2 72.5h5" stroke-width="1.2"/><path class="m" d="M50.2 60.5h42" stroke-width="2"/><path class="t" d="M119.8 49.5L136.8 44.5M119.8 49.5L136.8 59.5M119.8 49.5L136.8 74.5M119.8 69.5L136.8 44.5M119.8 69.5L136.8 59.5M119.8 69.5L136.8 74.5M136.8 44.5L153.8 59.5M136.8 59.5L153.8 59.5M136.8 74.5L153.8 59.5" stroke-width="1.1"/><circle class="l o" cx="119.8" cy="49.5" r="3.2"/><circle class="l o" cx="119.8" cy="69.5" r="3.2"/><circle class="l o" cx="136.8" cy="44.5" r="3.2"/><circle class="l o" cx="136.8" cy="59.5" r="3.2"/><circle class="l o" cx="136.8" cy="74.5" r="3.2"/><circle class="l o" cx="153.8" cy="59.5" r="3.2"/></g></g>
+          <g class="st5"><path class="m d" d="M35.5 24v-17M38.5 24v-20M41.5 24v-16M101 24v-17M104 24v-20M107 24v-16M166.5 24v-17M169.5 24v-20M172.5 24v-16" stroke-width="1.5" pathLength="1"/></g>
+        </svg>
+        <ol>
+          <li><a href="#contact"><b>Next</b> <span>ready for another floor</span></a></li>
+          <li><a href="#results"><b>Now</b> <span>AI/ML intern, IIT Roorkee</span></a></li>
+          <li><a href="#safestruct"><b>2026</b> <span>SafeStruct AI, patent filed</span></a></li>
+          <li><a href="#arshan-os"><b>2025</b> <span>Arshan OS, <i>from </i>bare metal</span></a></li>
+          <li><a href="#study"><b>2024</b> <span>IIT Madras and AKTU</span></a></li>
+          <li><a href="#house"><b>2019</b> <span>Civil engineering, AMU</span></a></li>
+        </ol>
+      </nav>
+
+      <dl class="block">
+        <div><dt>BS, 2024 to 2028</dt><dd>Data Science, IIT&nbsp;Madras</dd></div>
+        <div><dt>B.Tech, 2024 to 2027</dt><dd>Computer Science, AKTU</dd></div>
+        <div><dt>Patent filed</dt><dd>1</dd></div>
+        <div><dt>Publications</dt><dd>24</dd></div>
+        <div><dt>Google Cloud badges</dt><dd>149</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="results">
+      <header class="level"><h2>Measured at IIT Roorkee</h2><p>Now</p></header>
+      <p class="lead">I've been in the Built Environment Laboratory since September 2026, on two projects: reading a building's paperwork with AI, and sensing the people inside it.</p>
+
+      <div class="chart">
+        <p class="key" aria-hidden="true"><span class="k-before">Before</span><span class="k-after">After</span></p>
+        <ul>
+          <li data-draw style="--a:65.4;--b:99.1">
+            <div class="what"><h3>Fields read correctly, 61-page scanned bill</h3><p>Prompt redesigned, model run fully locally</p></div>
+            <p class="track"><span class="line"></span><span class="before"><i>Before: </i>65.4%</span> <span class="after"><i>After: </i>99.1%</span></p>
+          </li>
+          <li data-draw style="--a:36.4;--b:71.2">
+            <div class="what"><h3>Fields read correctly, unseen pages of the hardest bill</h3><p>Qwen3-VL-4B fine-tuned with LoRA</p></div>
+            <p class="track"><span class="line"></span><span class="before"><i>Before: </i>36.4%</span> <span class="after"><i>After: </i>71.2%</span></p>
+          </li>
+          <li data-draw style="--a:56;--b:92">
+            <div class="what"><h3>Products scored within 0.05 of the hand-checked value</h3><p>Ten causes of extraction error fixed</p></div>
+            <p class="track"><span class="line"></span><span class="before"><i>Before: </i>56%</span> <span class="after"><i>After: </i>92%</span></p>
+          </li>
+          <li data-draw class="ends" style="--a:0;--b:100">
+            <div class="what"><h3>Faces found in <span class="keep">low-resolution</span> thermal video</h3><p>Input upscaled 3x, no retraining</p></div>
+            <p class="track"><span class="line"></span><span class="before"><i>Before: </i>0 of 138</span> <span class="after"><i>After: </i>138 of 138</span></p>
+          </li>
+        </ul>
+        <p class="axis" aria-hidden="true"><span>0%</span><span>25</span><span>50</span><span>75</span><span>100%</span></p>
+        <p class="note">Readings were checked against hand-made answer keys, and the unseen pages are five that the model never trained on.</p>
+      </div>
+
+      <div class="halves">
+        <div>
+          <h3>AMP-GEN: material passports for buildings</h3>
+          <p>A material passport records what a building is made of, how much of it there is and how much can be used again. AMP-GEN is run with the Google Centre for Climate Technology via Manthan, Office of the Principal Scientific Adviser, Government of India.</p>
+          <ul>
+            <li>Compared three vision language models and three OCR engines on scanned bills of quantities. The one we chose runs on a local machine.</li>
+            <li>Rebuilt the circularity score, which rates how far a product avoids new raw material and landfill. Its average error fell by about 84%.</li>
+            <li>Built the website's module for Environmental Product Declarations: about 7,500 lines of Next.js, Express, TypeScript and Python. It matches about 90% of them to a material category on its own.</li>
+          </ul>
         </div>
-    </div>
-    <div class="tech-circle"></div>
-    <div class="tech-circle"></div>
-</section>
-    
-
-
-    <!-- About Section -->
-<section id="about" class="about">
-    <h2>About Me</h2>
-    <div class="about-content">
-        <div class="about-text">
-            <div class="about-photo-container">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/1736966835571.jpeg" alt="Arshan Ali Khan" class="about-photo">
-                <div class="about-photo-frame"></div>
-            </div>
-            <p>From Concrete to Code, and Creativity in Between</p>
-            <p>I began my journey with a Diploma in Civil Engineering from AMU, learning how to design strong foundations-both literally and metaphorically. Curiosity led me to explore the world of programming, and today I’m pursuing both a B.Tech in Computer Science from AKTU and a BS in Data Science from IIT Madras.
-Along the way, I discovered a passion for storytelling, content creation, and visual communication-blending my technical knowledge with creativity to design content, build communities, and solve real-world problems.
-</p>
-           
+        <div>
+          <h3>Kinetic facade: sensing the people inside</h3>
+          <p>A kinetic facade is an outer wall with moving parts. This one has to sense the people inside, so I built the module that does it, around a thermal camera.</p>
+          <ul>
+            <li>It finds a face, places 19 regions on it and logs seven temperature statistics for each.</li>
+            <li>A model made for one thermal camera found no faces on a <span class="keep">lower-resolution</span> one. Enlarging the picture 3x fixed that.</li>
+            <li>It can run without a screen, and is designed for a Raspberry Pi Zero&nbsp;2&nbsp;W.</li>
+          </ul>
         </div>
-        <div class="skills-container">
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>Software Engineering</span>
-                    <span>95%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 95%"></div>
-                </div>
-            </div>
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>Machine Learning</span>
-                    <span>88%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 88%"></div>
-                </div>
-            </div>
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>Systems Architecture</span>
-                    <span>90%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 90%"></div>
-                </div>
-            </div>
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>Cloud Infrastructure</span>
-                    <span>85%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 85%"></div>
-                </div>
-            </div>
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>Frontend Development</span>
-                    <span>80%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 80%"></div>
-                </div>
-            </div>
-            <div class="skill-item">
-                <div class="skill-name">
-                    <span>IoT & Embedded Systems</span>
-                    <span>75%</span>
-                </div>
-                <div class="skill-bar">
-                    <div class="skill-progress" style="width: 75%"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arshan Ali Khan | Engineering Portfolio</title>
-    <style>
-        /* Base Styles */
-        :root {
-            --primary: #00f0ff;
-            --primary-dark: #00d2e0;
-            --secondary: #7b00ff;
-            --secondary-light: #9e4dff;
-            --dark: #0a0a12;
-            --dark-accent: #141425;
-            --light: #e6f0ff;
-            --accent: #ff2a6d;
-            --text: #e0f7ff;
-            --border-radius: 4px;
-            --transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
-            --grid-line: rgba(0, 240, 255, 0.07);
-        }
+      </div>
+    </section>
 
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Space Grotesk', 'Chakra Petch', 'Segoe UI', sans-serif;
-        }
-
-        body {
-            background-color: var(--dark);
-            color: var(--text);
-            line-height: 1.6;
-            overflow-x: hidden;
-            background-image: 
-                linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
-                linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px),
-                radial-gradient(circle at 15% 25%, rgba(0, 240, 255, 0.15) 0%, transparent 45%),
-                radial-gradient(circle at 85% 75%, rgba(123, 0, 255, 0.15) 0%, transparent 45%);
-            background-size: 50px 50px, 50px 50px, 100% 100%, 100% 100%;
-            position: relative;
-        }
-
-        section {
-            padding: 120px 20px;
-            max-width: 1200px;
-            margin: 0 auto;
-            position: relative;
-            z-index: 1;
-        }
-
-        h2 {
-            font-size: 2.5rem;
-            margin-bottom: 2rem;
-            position: relative;
-            display: inline-block;
-            text-transform: uppercase;
-        }
-
-        h2::after {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: -10px;
-            width: 60px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary));
-            border-radius: 2px;
-        }
-
-        h2::before {
-            content: '';
-            position: absolute;
-            left: 0;
-            bottom: -10px;
-            width: 120px;
-            height: 4px;
-            background: linear-gradient(90deg, var(--primary), var(--secondary));
-            border-radius: 2px;
-            filter: blur(10px);
-            opacity: 0.7;
-        }
-
-        /* Education Section */
-        .education {
-            background: rgba(0, 240, 255, 0.02);
-            border-radius: var(--border-radius);
-            padding: 60px 40px;
-            margin-bottom: 80px;
-            position: relative;
-            overflow: hidden;
-            border: 1px solid rgba(0, 240, 255, 0.1);
-        }
-
-        .education::before {
-            content: '';
-            position: absolute;
-            width: 200px;
-            height: 200px;
-            background: radial-gradient(var(--secondary), transparent 70%);
-            left: -100px;
-            bottom: -100px;
-            border-radius: 50%;
-            filter: blur(60px);
-            opacity: 0.3;
-        }
-
-        .education-timeline {
-            position: relative;
-            padding-left: 30px;
-        }
-
-        .education-timeline::before {
-            content: '';
-            position: absolute;
-            height: 100%;
-            width: 2px;
-            background: rgba(255, 255, 255, 0.1);
-            left: 0;
-            top: 0;
-        }
-
-        .education-item {
-            position: relative;
-            padding-bottom: 50px;
-        }
-
-        .education-item:last-child {
-            padding-bottom: 0;
-        }
-
-        .education-dot {
-            position: absolute;
-            width: 20px;
-            height: 20px;
-            border-radius: 50%;
-            background: var(--secondary);
-            left: -39px;
-            top: 0;
-        }
-
-        .education-date {
-            font-size: 0.9rem;
-            color: var(--primary);
-            margin-bottom: 10px;
-        }
-
-        .education-title {
-            font-size: 1.3rem;
-            margin-bottom: 5px;
-        }
-
-        .education-institution {
-            font-weight: 500;
-            margin-bottom: 15px;
-            color: var(--text);
-        }
-
-        .education-details {
-            margin-top: 10px;
-        }
-
-        .education-grade {
-            display: inline-block;
-            padding: 5px 12px;
-            background: rgba(123, 0, 255, 0.1);
-            color: var(--primary);
-            border-radius: 20px;
-            font-size: 0.85rem;
-            margin-top: 10px;
-        }
-
-        .education-skills {
-            margin-top: 15px;
-        }
-
-        .education-skills-title {
-            font-size: 0.9rem;
-            font-weight: 600;
-            margin-bottom: 5px;
-            color: var(--secondary-light);
-        }
-
-        .education-skill-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-        }
-
-        .education-skill-tag {
-            padding: 4px 10px;
-            background: rgba(0, 240, 255, 0.1);
-            color: var(--text);
-            border-radius: 20px;
-            font-size: 0.8rem;
-        }
-
-        .institution-logo {
-            width: 50px;
-            height: 50px;
-            border-radius: 8px;
-            margin-right: 15px;
-            float: left;
-            background: rgba(255, 255, 255, 0.1);
-            padding: 5px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            border: 1px solid rgba(0, 240, 255, 0.2);
-        }
-        
-        /* Responsive */
-        @media (max-width: 768px) {
-            .education {
-                padding: 40px 20px;
-            }
-            
-            .education-skill-tags {
-                gap: 5px;
-            }
-            
-            .education-skill-tag {
-                padding: 3px 8px;
-                font-size: 0.75rem;
-            }
-        }
-    </style>
-</head>
-<body>
-   <!-- Education Section -->
-<section id="education" class="education">
-    <h2>Education</h2>
-    <div class="education-timeline">
-        <!-- IIT Madras -->
-        <div class="education-item">
-            <div class="education-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/iit-madras-logo-freelogovectors.net_.png" alt="IIT Madras logo" class="institution-img">
-            </div>
-            <div class="education-content">
-                <div class="education-date">Jan 2024</div>
-                <h3 class="education-title">Bachelor of Science - BS, Data Science</h3>
-                <div class="education-institution">Indian Institute of Technology, Madras</div>
-            </div>
-        </div>
-        
-        <!-- RAJSHREE INSTITUTE -->
-        <div class="education-item">
-            <div class="education-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/R1.png" alt="RAJSHREE INSTITUTE logo" class="institution-img">
-            </div>
-            <div class="education-content">
-                <div class="education-date">Sept 2024</div>
-                <h3 class="education-title">Bachelor of Technology - BTech, Computer Science and Engineering</h3>
-                <div class="education-institution">RAJSHREE INSTITUTE OF MANAGEMENT AND TECHNOLOGY, BAREILLY</div>
-            
-            </div>
-        </div>
-        
-        <!-- Aligarh Muslim University -->
-        <div class="education-item">
-            <div class="education-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/amu.png" alt="AMU logo" class="institution-img">
-            </div>
-            <div class="education-content">
-                <div class="education-date">Sep 2019 - May 2022</div>
-                <h3 class="education-title">Diploma in Engineering, Civil Engineering</h3>
-                <div class="education-institution">Aligarh Muslim University</div>
-                <div class="education-grade">Grade: 80.1</div>
-                
-                <div class="education-skills">
-                    <div class="education-skills-title">Skills:</div>
-                    <div class="education-skill-tags">
-                        
-                        <span class="education-skill-tag">Project Estimation</span>
-                        <span class="education-skill-tag">Land Surveying</span>
-                        <span class="education-skill-tag">Quantity Surveying</span>
-                        <span class="education-skill-tag">AutoCAD</span>
-                        <span class="education-skill-tag">Structural Engineering</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- St Aloysius College -->
-        <div class="education-item">
-            <div class="education-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/xvor5eok.png" alt="St Aloysius College logo" class="institution-img">
-            </div>
-            <div class="education-content">
-                <div class="education-date">2018 - 2019</div>
-                <h3 class="education-title">High School</h3>
-                <div class="education-institution">St Aloysius College</div>
-                <div class="education-grade">Grade: 93%</div>
-            </div>
-        </div>
-    </div>
-</section>
-    <!-- Projects Section -->
     <section id="projects">
-        <h2>Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <div class="project-image">
-    <video controls autoplay muted loop width="100%" style="border-radius: 10px;">
-        <source src="https://github.com/arshanalikhan/portfolio/blob/main/invisible_cloak.mp4" type="video/mp4">
-        
-    </video>
-</div>
- <div class="project-content">
-                   <h3 class="project-title">Invisible Cloak</h3>
-  <p class="project-description">
-    Real-time computer vision project using OpenCV to simulate an invisibility effect by masking a specific color
-    and replacing it with the captured background. Demonstrates background modeling, HSV masking, and image blending.
-  </p>
-                    <div class="project-tags">
-                        <span class="project-tag">OpenCV</span>
-                        <span class="project-tag">NumPy</span>
-                        <span class="project-tag">Python</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">View Demo</a>
-                        <a href="https://github.com/arshanalikhan/Invisible-Cloak/tree/main" class="project-link">Source Code</a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-image">
-                   <video controls autoplay muted loop width="100%" style="border-radius: 10px;">
-        <source src="https://github.com/arshanalikhan/portfolio/blob/main/civil.mp4" type="video/mp4">
-        
-    </video>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">
-Designing, planning, estimation and costing of residential building</h3>
+      <div class="wrap"><header class="level"><h2>Things I've built</h2><p>2025 to 2026</p></header></div>
 
-                    <p>• Detailed specifications of materials used<br>                    
-                        • Market survey <br>
-                    • Drawings of plans, elevations and section via AutoCAD<br>
-                    • Structural design including designs of slab , beam, column and footing<br>
-                    • Abstract of estimated cost<br> </p>
-                    <div class="project-tags">
-                        <span class="project-tag">AutoCAD</span>
-                        <span class="project-tag">Quantity Surveying</span>
-                        <span class="project-tag">
-Structural Engineering</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">Aligarh</a>
-                        <a href="#" class="project-link">Link</a>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="project-card">
-                <div class="project-image">
-                    <video controls autoplay muted loop width="100%" style="border-radius: 10px;">
-        <source src="videos/touch_typing.mp4" type="video/mp4">
-        
-    </video>
-                </div>
-                <div class="project-content">
-                    <h3 class="project-title">Touch Typing</h3>
-                    <p>High-performance simulator for quantum computing algorithms with intuitive visualization.</p>
-                    <div class="project-tags">
-                        <span class="project-tag">cvzone</span>
-                        <span class="project-tag">HandDetector</span>
-                        <span class="project-tag">sound effects</span>
-                    </div>
-                    <div class="project-links">
-                        <a href="#" class="project-link">Source code</a>
-                        <a href="#" class="project-link">GitHub</a>
-                    </div>
-                </div>
-            </div>
+      <article id="safestruct" class="safestruct">
+        <div class="beam">
+          <div class="wrap">
+            <svg data-draw viewBox="60 30 350 180" aria-hidden="true">
+              <path class="l crack" pathLength="1" d="M148 50l-6 25 8 13-9 13 12 16-10 14 8 15"/>
+              <path class="m ring" pathLength="1" d="M172 70c-14-23-66-18-73 13-7 30 19 50 46 45 31-5 47-32 27-56-5-6-11-9-19-10"/>
+              <path class="m pointer" pathLength="1" d="M182 108l34 58h14"/>
+              <text x="238" y="172">How wide, in mm?</text>
+              <text x="238" y="194">Does IS 456 allow it?</text>
+            </svg>
+          </div>
         </div>
+        <div class="wrap two">
+          <div>
+            <h3>SafeStruct AI</h3>
+            <p class="lead">Measures cracks from a photo, then checks them against the building code. It works offline.</p>
+            <p>Patent filed: application 202611077952, Indian Patent Office, June 2026. The code stays private while the patent is pending.</p>
+            <p class="go"><a href="https://github.com/arshanalikhan/safestruct-ai">See how it works</a></p>
+          </div>
+          <ol class="steps">
+            <li><b>Find the crack.</b> A YOLOv8 model I trained outlines it in the photo.</li>
+            <li><b>Measure it.</b> OpenCV turns the outline into a width in millimetres.</li>
+            <li><b>Look up the rule.</b> Sentence-BERT and FAISS find the clause that applies in IS&nbsp;456, India's concrete code.</li>
+            <li><b>Give the verdict.</b> Pass or fail, with no internet connection.</li>
+          </ol>
+        </div>
+      </article>
+
+      <article id="arshan-os" class="wrap two os">
+        <figure>
+          <div class="screen"><img src="assets/arshan-os.jpg" width="830" height="466" loading="lazy" alt="The Arshan OS desktop: a blue screen with one grey window titled Drag me, and an arrow pointer."></div>
+          <figcaption>The real screen, 320 by 200 pixels.</figcaption>
+        </figure>
+        <div>
+          <h3>Arshan OS</h3>
+          <p class="lead">A 32-bit graphical OS written from bare metal: no Linux, no GRUB, no C library.</p>
+          <p>The bootloader, paging, memory allocator, multitasking, file system, mouse driver and window manager are all my own code.</p>
+          <p class="built">C, x86 Assembly</p>
+          <p class="go"><a href="https://github.com/arshanalikhan/arshan-os">Read the source</a> <a href="https://youtu.be/ltjV5jMD07g">Watch IIT Madras BS Insider's video about it</a></p>
+        </div>
+      </article>
+
+      <div class="wrap">
+        <div class="cards">
+          <article class="card">
+            <img src="assets/glassdock.jpg" width="830" height="466" loading="lazy" alt="GlassDock: a dark glass bar with app icons, processor and memory use, network speed, battery and the time.">
+            <div>
+              <h3>GlassDock</h3>
+              <p>A glass taskbar for Windows 11 with live network speed, in as little as 9&nbsp;MB of memory. There are two versions that work the same, one in Rust and one in Python.</p>
+              <p class="built">Rust, Python</p>
+              <p class="go"><a class="whole" href="https://github.com/arshanalikhan/GlassDock">Get it</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/pixboard.jpg" width="830" height="466" loading="lazy" alt="Pixboard: a template panel on the left and a green pitch deck page open in the editor.">
+            <div>
+              <h3>Pixboard</h3>
+              <p>A design editor that runs entirely in your browser, with no account and no server. It handles templates, photos, video and animation, and saves to PNG, PDF or MP4.</p>
+              <p class="built">JavaScript</p>
+              <p class="go"><a class="whole" href="https://arshanalikhan.github.io/pixboard/">Open it</a> <a href="https://github.com/arshanalikhan/pixboard">Source</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/learning-tracker.jpg" width="830" height="466" loading="lazy" alt="AI Learning Tracker Pro: counts of concepts and chats, and a list with paging, process scheduling and memory mapping.">
+            <div>
+              <h3>AI Learning Tracker Pro</h3>
+              <p>Lists the concepts from your Gemini chats. The model, a DistilBERT I fine-tuned to spot technical terms, runs inside the Chrome extension, so there's no server.</p>
+              <p class="built">PyTorch, ONNX Runtime</p>
+              <p class="go"><a class="whole" href="https://chromewebstore.google.com/detail/ai-learning-tracker-pro/jinabjhdonnlmbmeeagjknmmdnpljgem">Add to Chrome</a></p>
+            </div>
+          </article>
+          <article class="card">
+            <img src="assets/net-meter.jpg" width="830" height="466" loading="lazy" alt="Net Meter: live download and upload speed, and data used today, yesterday, this month and in the last 30 days.">
+            <div>
+              <h3>Net Meter</h3>
+              <p>An ad-free speed and data meter for Android that needs no internet permission. It shows live speed in the status bar and totals for mobile data and Wi-Fi.</p>
+              <p class="built">Java, Android SDK</p>
+              <p class="go"><a class="whole" href="https://github.com/arshanalikhan/NetMeter/releases/latest">Get the app</a> <a href="https://github.com/arshanalikhan/NetMeter">Source</a></p>
+            </div>
+          </article>
+        </div>
+
+        <h3 class="sub">More to look at</h3>
+        <ul class="more">
+          <li><a href="https://github.com/arshanalikhan/collabsphere">CollabSphere</a>: a meetup planner for IIT Madras BS houses, with a shared map and QR check-in (<a href="https://collabsphere-one.vercel.app">try it</a>)</li>
+          <li><a href="https://github.com/arshanalikhan/reunite">Reunite</a>: helps families separated by floods find each other across relief camps. A hackathon prototype, built with Hira Irshad</li>
+          <li><a href="https://github.com/arshanalikhan/amp-gen-task">Material passport extractor</a>: pulled all 64 items out of a scanned bill of quantities</li>
+          <li><a href="https://github.com/arshanalikhan/FlipScreen">Flip Screen</a>: turns an Android screen upside down, so the charging cable can point up</li>
+          <li><a href="https://github.com/arshanalikhan/ai-cinematic-workflow">The Multiverse</a>: a music video made with generative AI</li>
+          <li><a href="https://github.com/arshanalikhan/Invisible-Cloak">Invisible Cloak</a>: makes a coloured cloth vanish from live webcam video</li>
+          <li><b>Free study kits</b>, with notes and mock papers: <a href="https://arshanalikhan.github.io/gate-cse/">GATE CSE 2027</a>, <a href="https://arshanalikhan.github.io/iitm-stats2-prep/">IIT Madras Statistics II</a>, <a href="https://arshanalikhan.github.io/aktu-bcs701-ai-prep/">AKTU AI</a>, <a href="https://arshanalikhan.github.io/nptel-genai-llm-prep/">NPTEL Generative AI</a></li>
+        </ul>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2>Professional Experience</h2>
-        <div class="timeline">
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">Sep 2024 - Present</div>
-                <h3 class="timeline-title">Student Member</h3>
-                <div class="timeline-company">Yantra - IITM BS Robotics Club · Full-time</div>
-                <p></p>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">Apr 2022 - May 2022</div>
-                <h3 class="timeline-title">
-Intern (Civil Engineering – Fast Track Training Program)</h3>
-                <div class="timeline-company">Civil Guruji · Internship</div>
-                <p>Completed a structured 30-day online internship designed to simulate real-world project workflows in civil engineering. The program emphasized practical knowledge through task-based learning and ended with a final assessment.</p>
-
-• Gained foundational skills in structural design, estimation, and project execution.<br>
-• Understood site engineering processes, quantity surveying, and standard construction practices. <br>
-• Worked through practical case studies to bridge academic learning with industry expectations. <br>
-• Earned a certificate upon successful completion of the final evaluation.</p>
-            </div>
-            
-            <div class="timeline-item">
-                <div class="timeline-dot"></div>
-                <div class="timeline-date">
-
-Sep 2019 - Aug 2020</div>
-                <h3 class="timeline-title">
-Student Member
-</h3>
-                <div class="timeline-company">
-
-AMURoboclub · Full-time</div>
-                <p></p>
-            </div>
-        </div>
+    <section class="wrap" id="research">
+      <header class="level"><h2>Patent, papers and awards</h2><p>2025 to 2026</p></header>
+      <ul class="schedule">
+        <li><p>Patent</p><div><h3>SafeStruct AI, filed June 2026</h3><p>Application 202611077952, Indian Patent Office</p></div></li>
+        <li><p>Publications</p><div><h3>24 on AI, IoT and infrastructure</h3><p>4 book chapters, a journal article, 12 conference papers and 7 seminar abstracts</p>
+          <details>
+            <summary>Show all 24</summary>
+            <h4>Book chapters</h4>
+            <ul>
+              <li>AI-Assisted Teaching and Learning of Indian Standard Codes in Civil Engineering Education. <cite>Pedagogical Advances in Teaching, Learning and Research</cite>, St. Joseph University (Nagaland) and Rajshree IMT, 2026. <span class="keep">ISBN 978-93-6126-708-3</span></li>
+              <li>Converging AI Frontiers: Edge Generative Models, Scalable Secure Architectures, and Industry 5.0 Applications. <cite>Intelligent Computing and AI Frontiers</cite>, Bhumi Publishing, February 2026. <span class="keep">ISBN 978-93-47587-80-1</span></li>
+              <li>Autonomous Intelligence as Algorithmic Sapience and Data-Centric Intelligence: The Fusion of AI, Data Science, and Industrial Transformation. <cite>Future of AI and Data Science: Transforming Industries and Society, Volume II</cite>, Bhumi Publishing, June 2026. <span class="keep">ISBN 978-81-688266-6-3</span></li>
+              <li>Convergent Intelligent Innovations Across Science, Humanities, Commerce, Management, AI, Cyber Law and Data Systems. <cite>Innovations Across Disciplines, Vol. I</cite>, Nature Light Publications, June 2026. <span class="keep">ISBN 978-81-69492-00-3</span></li>
+            </ul>
+            <h4>Journal article</h4>
+            <ul>
+              <li>Empowering Gen Alpha and Beta: AI-Driven Educational Systems in 2050. <cite>Journal of Indian Institute for Engineering, Management and Science</cite>, Vol. 4, May 2025. <span class="keep">ISSN 2347-6184</span></li>
+            </ul>
+            <h4>Conference papers: India@2047 (ICSSR-sponsored), KCMT Bareilly, April 2026</h4>
+            <ul>
+              <li>AI-Enabled Adaptive Learning Systems: Revolutionizing Education through Personalized, Data-Driven Approaches</li>
+            </ul>
+            <h4>Conference papers: ICAI-SACF 2026, Rajshree Group of Institutions, March 2026. <span class="keep">ISBN 978-81-956937-3-3</span></h4>
+            <ul>
+              <li>AI-Driven Intelligent Transportation Systems for Sustainable Smart Mobility</li>
+              <li>AI-Orchestrated Cyber-Physical Frameworks for Smart Manufacturing and Sustainable Industry 4.0 Automation</li>
+              <li>AI-Integrated Intelligent Transportation Systems for Carbon-Aware Urban Mobility Optimization in Smart Cities</li>
+              <li>AI-Driven Multi-Objective Energy Management for Low-Carbon Smart Infrastructure and Industrial Systems</li>
+            </ul>
+            <h4>Conference papers: Reformed Church University, Zimbabwe, September 2025</h4>
+            <ul>
+              <li>Engineering Resilient AI-Driven Learning: A Python-Powered Framework</li>
+              <li>Engineering Python-Powered AI for Inclusive Education and Skills Development</li>
+              <li>Smart Cities and ICT for Sustainable Infrastructure: A Pathway to Inclusive Socio-Economic Development</li>
+              <li>Sustainable Socio-Economic Development Through Emerging Technologies</li>
+              <li>Peacebuilding as a Catalyst for Sustainable Socio-Economic Development</li>
+              <li>Harnessing Religious Tourism for Sustainable Socio-Economic Development</li>
+              <li>Religious Tourism as a Catalyst for Sustainable Socio-Economic Development: Peace, Equity and Security</li>
+            </ul>
+            <h4>Seminar abstracts: Institution of Engineers (India), 2025</h4>
+            <ul>
+              <li>Embedded IoT Architecture with Adaptive Energy Optimization and Real-Time Protocol Management for Heterogeneous Sensor Networks, December</li>
+              <li>Circular-Economy-Driven Retrofitting: Pathways to Net-Zero and Resilient Infrastructure, September. <span class="keep">ISBN 978-93-344-1742-5</span></li>
+              <li>Advancements in AI-Driven Cognitive Systems for Decision-Making, August. <span class="keep">ISBN 978-93-343-6447-7</span></li>
+              <li>Leveraging AI and IoT for Proactive Safety Management in Process Plant Environments, June. <span class="keep">ISBN 978-93-343-2015-2</span></li>
+              <li>AI-Driven Cyber-Physical Security Framework for Process Industries, June</li>
+              <li>Predictive Safety Systems in Process Industries Using Machine Learning and IoT Analytics, June</li>
+              <li>Rural Industrialization: Solar-Powered Cold Storage, A Catalyst for Sustainable Agro-Industries in Rural India, May</li>
+            </ul>
+          </details></div></li>
+        <li><p>Leadership</p><div><h3>Aspire Leaders Program, 2025</h3><p>One of 9,988 finalists from 54,337 applicants. It's run by the Aspire Institute, which was founded at Harvard. In June 2026 a high-scoring seed fund application also earned me free access to HBS Foundry, Harvard Business School's platform for founders.</p></div></li>
+        <li><p>First places</p><div><h3>AI Exhibition and Brain Blitz</h3><p>The AI Exhibition at the Pre-India AI Summit, February 2026, and Rajshree IMT's Brain Blitz coding quiz, February 2025</p></div></li>
+        <li><p>Seminar awards</p><div><h3>Four certificates of appreciation with trophy, 2025</h3><p>Institution of Engineers (India), for papers on solar cold storage, process safety, circular retrofitting and embedded IoT</p></div></li>
+        <li><p>Google Cloud</p><div><h3>149 badges</h3><p>88 of them are skill badges, in areas like AI agents, BigQuery, Kubernetes and Terraform (<a href="https://www.skills.google/public_profiles/a1cfcb3e-2afa-4f96-9d96-ed826e5c6285">see them all</a>)</p></div></li>
+        <li><p>Concrete</p><div><h3>Three ACI University certificates</h3><p>From the American Concrete Institute: Fundamentals of Concrete and Materials, Concrete Constructability, and Control of Cracking in Concrete Structures</p></div></li>
+      </ul>
     </section>
-    <!-- Licenses & Certifications Section -->
-<section id="certifications" class="certifications">
-    <h2>Licenses & Certifications</h2>
-    <div class="certifications-timeline">
-        <!-- Pantech.AI - AI -->
-        <div class="certification-item">
-            <div class="certification-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/PANTECH-AI-TRANS-r1c9xaoxstzqhjxud2hfawlq7xwqf4eyztp8ws1ui2.png" alt="Pantech.AI logo" class="institution-img">
-            </div>
-            <div class="certification-content">
-                <h3 class="certification-title">Master class on Artificial Intelligence (30 days)</h3>
-                <div class="certification-institution">Pantech.AI</div>
-                <div class="certification-date">Issued Jun 2022</div>
-                <div class="certification-id">Credential ID PS-AI-JUNE-2022-0114</div>
-                <div class="certification-skills">
-                    
-                </div>
-            </div>
+
+    <section class="wrap" id="experience">
+      <header class="level"><h2>Work and study</h2><p>2019 to now</p></header>
+      <div class="halves">
+        <div>
+          <h3 class="sub">Work</h3>
+          <ul class="schedule">
+            <li><p>Sep 2026 to now</p><div><h4>AI/ML Intern</h4><p>Built Environment Laboratory, IIT Roorkee</p></div></li>
+            <li><p>Jul 2026 to now</p><div><h4>Regional Coordinator, Lucknow</h4><p>Saranda House, IIT Madras</p></div></li>
+            <li><p>May 2026 to now</p><div><h4>Founder</h4><p>Arshan Labs</p></div></li>
+            <li><p>Sep 2025 to now</p><div><h4>Graphic Designer and Video Editor</h4><p>Saranda House, IIT Madras</p></div></li>
+            <li><p>Jul 2025 to Jul 2026</p><div><h4>Content Creator, Outreach Team Member</h4><p>Pixels N Panels and Algo Allies, IIT Madras</p></div></li>
+            <li><p>Apr to May 2022</p><div><h4>Civil Engineering Intern</h4><p>Civil Guruji</p></div></li>
+          </ul>
         </div>
-        
-        <!-- Pantech.AI - Embedded C -->
-        <div class="certification-item">
-            <div class="certification-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/PANTECH-AI-TRANS-r1c9xaoxstzqhjxud2hfawlq7xwqf4eyztp8ws1ui2.png" alt="Pantech.AI logo" class="institution-img">
-            </div>
-            <div class="certification-content">
-                <h3 class="certification-title">Master class on Embedded C Programming</h3>
-                <div class="certification-institution">Pantech.AI</div>
-                <div class="certification-date">Issued Jun 2022</div>
-                <div class="certification-id">Credential ID PS-EMBEDDED-C-0107</div>
-                <div class="certification-skills">
-                    
-                </div>
-            </div>
+        <div id="study">
+          <h3 class="sub" id="education">Study</h3>
+          <ul class="schedule">
+            <li><p>2024 to 2028</p><div><h4>BS, Data Science and Applications</h4><p>Indian Institute of Technology Madras</p></div></li>
+            <li><p>2024 to 2027</p><div><h4>B.Tech, Computer Science and Engineering</h4><p>Rajshree Institute of Management and Technology, AKTU</p></div></li>
+            <li><p>2019 to 2022</p><div><h4>Diploma, Civil Engineering, 80.4%</h4><p>Aligarh Muslim University</p></div></li>
+          </ul>
+          <p>Student member of the Institution of Civil Engineers (UK) and the American Society of Civil Engineers, and a member of Yantra, the IIT Madras BS robotics club.</p>
         </div>
-        
-        <!-- Civil Guruji -->
-        <div class="certification-item">
-            <div class="certification-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/Civil-Guruji-Logo.png" alt="Civil Guruji logo" class="institution-img">
-            </div>
-            <div class="certification-content">
-                <h3 class="certification-title">30 Days Fast Track Internship</h3>
-                <div class="certification-institution">Civil Guruji</div>
-                <div class="certification-date">Issued May 2022</div>
-                <div class="certification-id">Credential ID O/I/IN/B1/1418</div>
-                <div class="certification-document">
-                    <a href="#" class="certification-link">Show credential</a>
-                </div>
-                <div class="certification-skills">
-                    <div class="certification-skills-title">Skills:</div>
-                    <div class="certification-skill-tags">
-                        <span class="certification-skill-tag">Structural Engineering</span>
-                        <span class="certification-skill-tag">Quantity Surveying</span>
-                        <span class="certification-skill-tag">AutoCAD</span>
-                    </div>
-                </div>
-                <div class="certification-details">
-                    Certificate awarded after successful completion of a 30-day online internship in Civil Engineering conducted by Civil Guruji, covering project workflows, site management, and more.
-                </div>
-            </div>
-        </div>
-        
-        <!-- Mahindra Pride Classroom -->
-        <div class="certification-item">
-            <div class="certification-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/mpc.jpeg" alt="Mahindra logo" class="institution-img">
-            </div>
-            <div class="certification-content">
-                <h3 class="certification-title">Employability skill development training programme</h3>
-                <div class="certification-institution">Mahindra Pride Classroom</div>
-                <div class="certification-date">Issued Oct 2021</div>
-                <div class="certification-skills">
-                    
-                </div>
-            </div>
-        </div>
-        
-        <!-- Coursera -->
-        <div class="certification-item">
-            <div class="certification-dot"></div>
-            <div class="institution-logo">
-                <img src="https://github.com/arshanalikhan/portfolio/blob/main/COUR_BIG-e3284ace.png" alt="Coursera logo" class="institution-img">
-            </div>
-            <div class="certification-content">
-                <h3 class="certification-title">Create a Resume and Cover Letter with Google Docs</h3>
-                <div class="certification-institution">Coursera</div>
-                <div class="certification-date">Issued Jul 2021</div>
-            </div>
-        </div>
+      </div>
+
+      <h3 class="sub" id="skills">What I work with</h3>
+      <dl class="skills">
+        <div><dt>AI and machine learning</dt><dd>PyTorch, Hugging Face Transformers, LoRA fine-tuning, model quantisation, vision language models, YOLOv8, OpenCV, Sentence-BERT, FAISS, ONNX Runtime, Ollama</dd></div>
+        <div><dt>Programming</dt><dd>Python, C, x86 Assembly, JavaScript, TypeScript, SQL</dd></div>
+        <div><dt>Web, cloud and systems</dt><dd>Next.js, React, Node.js, Express, Flask, MongoDB, Google Cloud, Linux, Git, QEMU</dd></div>
+        <div><dt>Civil engineering</dt><dd>Reinforced concrete design to IS 456, quantity estimation and costing, structural auditing, concrete technology, remote sensing, AutoCAD</dd></div>
+        <div><dt>Design and video</dt><dd>Posters, video editing, DaVinci Resolve</dd></div>
+        <div><dt>Spoken</dt><dd>Hindi, English and Urdu, with elementary Arabic</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="house">
+      <header class="level"><h2>It started with a house</h2><p>2019 to 2022</p></header>
+      <p class="lead">For my civil engineering diploma at Aligarh Muslim University, I designed a three-storey house: the drawings in AutoCAD, the reinforced concrete slabs, beams, columns and footings, then the quantities and the cost.</p>
+      <div class="drawings">
+        <img src="assets/house-elevation.webp" width="1132" height="1284" loading="lazy" alt="Front elevation: a three-storey house with balconies, a garage and a stair tower.">
+        <img src="assets/house-section.webp" width="1020" height="1228" loading="lazy" alt="Section A-A: three floors, 3100 mm high, with a staircase on the right and footings below.">
+        <img src="assets/house-plan.webp" width="1060" height="1608" loading="lazy" alt="Ground floor plan with rooms, kitchen, lobby, courtyard, garage and lawn, dimensioned in millimetres.">
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Ready for another floor</h2>
+        <p class="lead">If you're hiring, or want to talk about anything here, email me.</p>
+        <p class="address"><a href="mailto:arshanalikhan.ai@gmail.com">arshanalikhan.ai@gmail.com</a></p>
+        <p class="buttons">
+          <a class="button" href="https://www.linkedin.com/in/arshanalikhan/">LinkedIn</a>
+          <a class="button" href="https://github.com/arshanalikhan">GitHub</a>
+        </p>
+        <p class="date"><span>Uttar Pradesh, India.</span> <span>Updated December 2026.</span></p>
+      </div>
+      <img src="assets/arshan.jpg" width="480" height="599" loading="lazy" alt="Arshan Ali Khan, smiling, in a navy jacket.">
     </div>
-</section>
-
-
-<!-- Languages Section -->
-<section id="languages" class="languages">
-    <h2>Languages</h2>
-    <div class="languages-container">
-        <!-- Hindi -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">Hindi</h3>
-                <span class="language-level">Native or bilingual proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 100%"></div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- English -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">English</h3>
-                <span class="language-level">Full professional proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 100%"></div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Urdu -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">Urdu</h3>
-                <span class="language-level">Professional working proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 85%"></div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Arabic -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">Arabic</h3>
-                <span class="language-level">Elementary proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 40%"></div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Persian -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">Persian</h3>
-                <span class="language-level">Elementary proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 35%"></div>
-                </div>
-            </div>
-        </div>
-        
-        <!-- Turkish -->
-        <div class="language-item">
-            <div class="language-info">
-                <h3 class="language-name">Turkish</h3>
-                <span class="language-level">Elementary proficiency</span>
-            </div>
-            <div class="language-progress-container">
-                <div class="language-progress-bar">
-                    <div class="language-progress" style="width: 30%"></div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<style>
-/* Languages Section Styling */
-.languages {
-    background: rgba(123, 0, 255, 0.02);
-    border-radius: var(--border-radius);
-    padding: 60px 40px;
-    margin-bottom: 80px;
-    position: relative;
-    overflow: hidden;
-    border: 1px solid rgba(123, 0, 255, 0.1);
-}
-
-.languages::before {
-    content: '';
-    position: absolute;
-    width: 200px;
-    height: 200px;
-    background: radial-gradient(var(--primary), transparent 70%);
-    right: -100px;
-    top: -100px;
-    border-radius: 50%;
-    filter: blur(60px);
-    opacity: 0.3;
-}
-
-.languages-container {
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-    margin-top: 30px;
-}
-
-.language-item {
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-    position: relative;
-}
-
-.language-info {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-}
-
-.language-name {
-    font-size: 1.2rem;
-    margin: 0;
-    font-weight: 600;
-}
-
-.language-level {
-    font-size: 0.85rem;
-    color: var(--primary);
-    background: rgba(0, 240, 255, 0.1);
-    padding: 4px 12px;
-    border-radius: 20px;
-}
-
-.language-progress-container {
-    width: 100%;
-}
-
-.language-progress-bar {
-    height: 8px;
-    width: 100%;
-    background: rgba(255, 255, 255, 0.1);
-    border-radius: 4px;
-    overflow: hidden;
-}
-
-.language-progress {
-    height: 100%;
-    background: linear-gradient(90deg, var(--primary), var(--secondary));
-    border-radius: 4px;
-    transition: width 1s ease;
-}
-
-/* Add glow effect to the progress bars */
-.language-progress::after {
-    content: '';
-    position: absolute;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.2), transparent);
-    transform: translateX(-100%);
-    animation: shimmer 2s infinite;
-}
-
-@keyframes shimmer {
-    100% {
-        transform: translateX(100%);
-    }
-}
-
-/* Responsive Styles */
-@media (max-width: 768px) {
-    .languages {
-        padding: 40px 20px;
-    }
-    
-    .language-info {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 8px;
-    }
-    
-    .language-level {
-        font-size: 0.75rem;
-    }
-}
-</style>
-
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Get In Touch</h2>
-        <div class="contact-form">
-            <form class="form-grid">
-                <div class="form-group">
-                    <label for="name" class="form-label">Name</label>
-                    <input type="text" id="name" class="form-input" placeholder="Your name">
-                </div>
-                
-                <div class="form-group">
-                    <label for="email" class="form-label">Email</label>
-                    <input type="email" id="email" class="form-input" placeholder="Your email">
-                </div>
-                
-                <div class="form-group full">
-                    <label for="subject" class="form-label">Subject</label>
-                    <input type="text" id="subject" class="form-input" placeholder="Subject">
-                </div>
-                
-                <div class="form-group full">
-                    <label for="message" class="form-label">Message</label>
-                    <textarea id="message" class="form-textarea" placeholder="Your message"></textarea>
-                </div>
-                
-                <div class="form-group full">
-                    <button type="submit" class="form-submit">Send Message</button>
-                </div>
-            </form>
-        </div>
-    </section>
-
-
-    
-
-    <!-- Footer -->
-    <footer>
-        <div class="footer-content">
-            <div class="logo">Arshan<span> Ali Khan</span></div>
-            
-            <div class="social-links">
-                <a href="#" class="social-link">in</a>
-                <a href="#" class="social-link">gh</a>
-                <a href="#" class="social-link">tw</a>
-                <a href="#" class="social-link">yt</a>
-            </div>
-            
-            <div class="footer-nav">
-                <a href="#home">Home</a>
-                <a href="#about">About</a>
-                <a href="#projects">Projects</a>
-                <a href="#experience">Experience</a>
-                <a href="#contact">Contact</a>
-            </div>
-            
-            <div class="copyright">
-                © 2025 Arshan Ali Khan. All rights reserved.
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+  </footer>
 </body>
 </html>
-
-
-
